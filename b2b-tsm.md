@@ -1,23 +1,23 @@
 # 预备知识
-CRP：京东公司平台销售商品
-OFC  京东的订单体系
-ECLP   京东物流开放平台架构ECLP,（Electronic Commerce Logistics Platform
-）中文名：仓海系统  1.顾名思义，京东全国覆盖的物流网络如大海般辽阔，
-京东仓储强大的产能和无限存储能力，为商家提供良好服务
-CLPS    Cloud Logistics Platform System 云物流平台系统
-WMS   智能仓储管理流程
-ODC_Transfer
-TMS   运输管理系统
-LTMS  签到 提货 发车
-京管家  配载 到车  妥投 
-TFC
-DTC
-OMC
-WSG库房管家
-青龙预分拣
-KA客户   关键客户
-LCC
-USF
+* CRP：京东公司平台销售商品
+* OFC  京东的订单体系
+* ECLP   京东物流开放平台架构ECLP,（Electronic Commerce Logistics Platform
+* ）中文名：仓海系统  1.顾名思义，京东全国覆盖的物流网络如大海般辽阔，
+* 京东仓储强大的产能和无限存储能力，为商家提供良好服务
+* CLPS    Cloud Logistics Platform System 云物流平台系统
+* WMS   智能仓储管理流程
+* ODC_Transfer
+* TMS   运输管理系统
+* LTMS  签到 提货 发车
+* 京管家  配载 到车  妥投 
+* TFC
+* DTC
+* OMC
+* WSG库房管家
+* 青龙预分拣
+* KA客户   关键客户
+* LCC
+* USF
 食品冷链、零担物流、化工物流、第三方物流、电商物流；
 京东物流也是一家被逼出来的物流公司。同样以自营模式为主的京东，从3C数码起家。
 因为包裹价高，总是被偷。高投诉率让刘强东下定决心要自建物流体系
